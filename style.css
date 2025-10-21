@@ -1,0 +1,421 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 25s ease-in-out infinite;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Animasi Gradient Background - Ultra Smooth */
+@keyframes gradientShift {
+    0% {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    10% {
+        background: linear-gradient(135deg, #7b68ee 0%, #8b5cf6 100%);
+    }
+    20% {
+        background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+    }
+    30% {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+    40% {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+    50% {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+    60% {
+        background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+    }
+    70% {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+    80% {
+        background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    }
+    90% {
+        background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);
+    }
+    100% {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* Header Section */
+.header {
+    background: linear-gradient(135deg, #d70a53 0%, #a80738 100%);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.logo-debian {
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    font-weight: bold;
+    color: #d70a53;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Student Info */
+.student-info {
+    background: #f8f9fa;
+    padding: 20px;
+    border-bottom: 3px solid #d70a53;
+}
+
+.student-info h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.student-info p {
+    color: #666;
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+/* Content Section */
+.content {
+    padding: 40px;
+}
+
+.section {
+    margin-bottom: 50px;
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section Title */
+.section-title {
+    color: #d70a53;
+    font-size: 2em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #d70a53;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-number {
+    background: #d70a53;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.section-content {
+    line-height: 1.8;
+    color: #444;
+    font-size: 1.1em;
+}
+
+/* Highlight Box */
+.highlight-box {
+    background: linear-gradient(135deg, #fff5f7 0%, #ffe9ee 100%);
+    padding: 25px;
+    border-left: 5px solid #d70a53;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(215, 10, 83, 0.1);
+}
+
+.highlight-box h4 {
+    color: #d70a53;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+/* Feature Grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.feature-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(215, 10, 83, 0.2);
+    border-color: #d70a53;
+}
+
+.feature-card h5 {
+    color: #d70a53;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+/* Download Button */
+.download-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #d70a53 0%, #a80738 100%);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin: 20px 10px;
+    box-shadow: 0 5px 15px rgba(215, 10, 83, 0.3);
+    transition: all 0.3s ease;
+}
+
+.download-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(215, 10, 83, 0.4);
+}
+
+/* Steps Container */
+.steps-container {
+    counter-reset: step-counter;
+}
+
+.step {
+    background: #f8f9fa;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border-left: 5px solid #d70a53;
+    position: relative;
+    padding-left: 80px;
+}
+
+.step::before {
+    counter-increment: step-counter;
+    content: counter(step-counter);
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #d70a53;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.3em;
+    box-shadow: 0 5px 15px rgba(215, 10, 83, 0.3);
+}
+
+.step h4 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.step p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* Timeline */
+.timeline {
+    margin: 30px 0;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.timeline-year {
+    background: #d70a53;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    min-width: 100px;
+    text-align: center;
+}
+
+.timeline-content {
+    flex: 1;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Links */
+a {
+    color: #d70a53;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #a80738;
+    text-decoration: underline;
+}
+
+/* Code Style */
+code {
+    background: #f4f4f4;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    color: #d70a53;
+    font-size: 0.9em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.8em;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 1.5em;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .step {
+        padding-left: 60px;
+    }
+
+    .step::before {
+        width: 35px;
+        height: 35px;
+        font-size: 1.1em;
+        left: 15px;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+    }
+
+    .timeline-year {
+        width: 100%;
+    }
+
+    .download-button {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-debian {
+        width: 120px;
+        height: 120px;
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 1.5em;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .section-title {
+        font-size: 1.3em;
+    }
+
+    .section-number {
+        width: 35px;
+        height: 35px;
+        font-size: 1.1em;
+    }
+
+    .highlight-box {
+        padding: 15px;
+    }
+
+    .step {
+        padding: 15px;
+        padding-left: 55px;
+    }
+}
